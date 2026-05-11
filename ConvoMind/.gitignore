@@ -1,0 +1,13 @@
+# Virtual environments
+venv/
+.env/
+
+# NLTK data
+legacy/nltk_data/
+
+# OS / temp
+__pycache__/
+*.pyc
+
+# Accidental binaries
+main
